@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-10T12:00:00Z",
+  "updatedAt": "2026-11-27T12:00:00Z",
   "feed": {
     "path": "feed.json",
-    "version": 1
+    "version": 2
   },
   "figures": {
     "path": "figures.json",
@@ -21,6 +21,18 @@
       "version": 2,
       "minSchema": 1,
       "order": 10
+    },
+    {
+      "id": "ai-tech-2026",
+      "title": "AI, Tech & Innovation",
+      "subtitle": "November 2026 Spotlight",
+      "icon": "bolt",
+      "color": "indigo",
+      "access": "plus",
+      "path": "spotlights/ai-tech-2026.json",
+      "version": 1,
+      "minSchema": 1,
+      "order": 20
     }
   ],
   "trackers": [

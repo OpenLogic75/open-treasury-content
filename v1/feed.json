@@ -1,7 +1,55 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "posts": [
+    {
+      "id": "2026-11-27-ai-tech-spotlight",
+      "publishedAt": "2026-11-27T12:00:00Z",
+      "tag": "Spotlight",
+      "title": "AI, Tech & Innovation: the November Spotlight is out",
+      "summary": "Over £700m of new AI measures, £14bn a year for science, and what tech pays in tax.",
+      "icon": "bolt",
+      "color": "indigo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Our November Spotlight follows the money in AI and technology: what the government spends on science and AI, what Budget 2026 added, what tech companies pay in tax, and whether AI can deliver a smaller, better state."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "£700m+",
+              "label": "New AI measures in Budget 2026"
+            },
+            {
+              "value": "£14.1bn",
+              "label": "DSIT R&D spending, 2026-27"
+            },
+            {
+              "value": "£944m",
+              "label": "Digital Services Tax paid, 2025-26"
+            },
+            {
+              "value": "~35%",
+              "label": "Firms (10+ staff) using AI"
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Read the AI, Tech & Innovation Spotlight",
+          "action": {
+            "type": "spotlight",
+            "id": "ai-tech-2026"
+          }
+        },
+        {
+          "type": "source",
+          "text": "Sources: HM Treasury Budget 2026; DSIT; HMRC; ONS"
+        }
+      ]
+    },
     {
       "id": "2026-10-31-budget-spotlight",
       "publishedAt": "2026-10-31T09:00:00Z",

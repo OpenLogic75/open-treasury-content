@@ -1,0 +1,933 @@
+{
+  "schema": 1,
+  "id": "ai-tech-2026",
+  "version": 1,
+  "updatedAt": "2026-11-27",
+  "theme": {
+    "primary": "#3949AB",
+    "deep": "#1A237E",
+    "light": "#5C6BC0"
+  },
+  "hero": {
+    "kicker": "SPOTLIGHT SERIES · NOVEMBER 2026",
+    "title": "AI, Tech & Innovation",
+    "summary": "Over £700 million of new AI measures in the Budget, £14 billion a year for science, and a plan for a smaller state run with AI. What the government spends on technology, what tech pays in tax, and what it all means for the public finances",
+    "stats": [
+      {
+        "value": "£700m+",
+        "label": "New AI measures in Budget 2026"
+      },
+      {
+        "value": "£14.1bn",
+        "label": "DSIT R&D spending, 2026-27"
+      },
+      {
+        "value": "£8.2bn",
+        "label": "R&D tax relief claimed, 2024-25"
+      },
+      {
+        "value": "~35%",
+        "label": "Firms (10+ staff) using AI"
+      }
+    ]
+  },
+  "tabs": [
+    {
+      "title": "Overview",
+      "icon": "assessment",
+      "header": {
+        "title": "Overview",
+        "subtitle": "Where public money meets AI and technology"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "The short version",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "AI was one of the biggest themes of Budget 2026. The Chancellor put over £700 million into AI security, adoption, data centres and British chips, on top of a science department that will spend up to £14.1 billion on research and development this year.\n\nThe money is small next to the NHS or pensions, but the stakes are large. The government is betting that AI raises productivity across the economy and lets a smaller Civil Service do more, while trying to keep Britain less dependent on foreign technology."
+            },
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "£700m+",
+                  "label": "New AI measures in Budget 2026"
+                },
+                {
+                  "value": "£14.1bn",
+                  "label": "DSIT R&D spending, 2026-27"
+                },
+                {
+                  "value": "£944m",
+                  "label": "Digital Services Tax paid, 2025-26"
+                },
+                {
+                  "value": "~35%",
+                  "label": "Firms (10+ staff) using AI, June 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Five things to know",
+          "blocks": [
+            {
+              "type": "bullet",
+              "title": "Security comes first",
+              "text": "Around £500 million of the Budget's AI money goes on security: the AI Security Institute, cyber defence and a new AI biosecurity lab."
+            },
+            {
+              "type": "bullet",
+              "title": "A sovereign AI push",
+              "text": "£140 million more for the Sovereign AI Unit, to back UK AI companies so they scale here rather than abroad."
+            },
+            {
+              "type": "bullet",
+              "title": "R&D is the big budget",
+              "text": "DSIT will spend up to £14.1 billion on R&D in 2026-27, part of £86 billion of public R&D over the Spending Review period."
+            },
+            {
+              "type": "bullet",
+              "title": "Big tech pays more",
+              "text": "Digital Services Tax receipts have risen every year, from £380 million in 2021-22 to £944 million in 2025-26."
+            },
+            {
+              "type": "bullet",
+              "title": "A smaller state, run by AI",
+              "text": "Admin budgets will be cut 20% by 2029-30, with £85 million for AI tools across the Civil Service."
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Why it matters for the public finances",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The OECD estimates AI could add between 0.4 and 1.3 percentage points a year to UK productivity growth over the next decade. Faster productivity growth means a bigger economy and more tax revenue, so even the low end of that range would matter for borrowing and debt."
+            },
+            {
+              "type": "note",
+              "text": "This is an OECD estimate of what AI could do, not a government forecast."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, para 4.127 and footnote 154 (OECD, June 2025)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Money",
+      "icon": "payments",
+      "header": {
+        "title": "The Money",
+        "subtitle": "What the state spends on science, tech and AI"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "The science department's budget, 2026-27",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The Department for Science, Innovation and Technology (DSIT) is mostly a capital department: nearly all its money funds research, equipment and investment rather than day-to-day running costs."
+            },
+            {
+              "type": "row",
+              "label": "Capital budget (CDEL)",
+              "value": "£15.2bn",
+              "detail": "£15,209.2m, including financial transactions"
+            },
+            {
+              "type": "row",
+              "label": "Day-to-day budget (RDEL)",
+              "value": "£917.8m",
+              "detail": "Up 8.1% on the Spending Review plan"
+            },
+            {
+              "type": "row",
+              "label": "Research & development",
+              "value": "£14.1bn",
+              "detail": "£14,056m, up 3.5% on 2025-26"
+            },
+            {
+              "type": "row",
+              "label": "Public R&D, Spending Review period",
+              "value": "£86bn",
+              "detail": "Across government, 2026-27 to 2029-30"
+            },
+            {
+              "type": "source",
+              "text": "Source: DSIT Main Estimate memorandum 2026 to 2027, May 2026, sections 1.3, 1.8 and 4.1"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "UK Research and Innovation (UKRI)",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "UKRI hands out most of the government's research money, through the seven research councils and Innovate UK. It gets £9.2 billion in 2026-27 and £38.6 billion over four years."
+            },
+            {
+              "type": "bar",
+              "label": "Curiosity-driven research",
+              "value": 3653,
+              "max": 3653,
+              "valueText": "£3.65bn"
+            },
+            {
+              "type": "bar",
+              "label": "Enabling & strengthening UK R&D",
+              "value": 2004,
+              "max": 3653,
+              "valueText": "£2.00bn"
+            },
+            {
+              "type": "bar",
+              "label": "Government & societal priorities",
+              "value": 1924,
+              "max": 3653,
+              "valueText": "£1.92bn"
+            },
+            {
+              "type": "bar",
+              "label": "Supporting innovative companies",
+              "value": 1638,
+              "max": 3653,
+              "valueText": "£1.64bn"
+            },
+            {
+              "type": "text",
+              "text": "Within UKRI, £240 million goes on large-scale compute in 2026-27."
+            },
+            {
+              "type": "source",
+              "text": "Source: DSIT Main Estimate memorandum 2026 to 2027, May 2026, sections 1.8 and 4.4. UKRI total £9,220m; may change as DSIT programmes are confirmed"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Budget 2026: the new AI money",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Measure",
+                "Amount",
+                "When"
+              ],
+              "rows": [
+                [
+                  "AI Security Institute",
+                  "£120m",
+                  "2026-27 to 2029-30"
+                ],
+                [
+                  "AI Biosecurity Lab + surveillance",
+                  "£165m",
+                  "From 2027-28"
+                ],
+                [
+                  "NERV cyber vulnerability centre",
+                  "£70m",
+                  "New"
+                ],
+                [
+                  "National Cyber Shield",
+                  "£60m",
+                  "First phase"
+                ],
+                [
+                  "AI Pathfinder Fund",
+                  "£60m",
+                  "2026-27 to 2029-30"
+                ],
+                [
+                  "Sovereign AI Fund (extra)",
+                  "£60m",
+                  "2027-28 to 2029-30"
+                ],
+                [
+                  "Sovereign AI R&D procurement",
+                  "£80m",
+                  "Extra"
+                ],
+                [
+                  "Civil Service AI fund",
+                  "£50m",
+                  "2027-28 and 2028-29"
+                ],
+                [
+                  "National Agentic Security Unit",
+                  "£40m",
+                  "New"
+                ],
+                [
+                  "GovAI",
+                  "£35m",
+                  "New"
+                ],
+                [
+                  "Local AI partnerships",
+                  "£30m",
+                  "Pilot"
+                ],
+                [
+                  "Public sector AI defence",
+                  "£24m",
+                  "Extra"
+                ],
+                [
+                  "AI Economics Institute",
+                  "£23m",
+                  "Extra"
+                ],
+                [
+                  "AI hardware & chip design",
+                  "£20m",
+                  "Extra"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "text": "The Budget gives two figures for local AI partnerships: £30 million in chapter 4 (para 4.135) and £15 million in chapter 6 (para 6.101). We show the chapter 4 figure."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, paras 2.15, 4.128–4.141, 6.99–6.112"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "What it costs, year by year",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Budget line 31, \"Artificial Intelligence\", is the cost of the new AI package to the public finances. It peaks at £185 million in 2028-29 and totals £490 million over six years."
+            },
+            {
+              "type": "line_chart",
+              "title": "Cost of the Budget's AI package (£m)",
+              "labels": [
+                "2026-27",
+                "2027-28",
+                "2028-29",
+                "2029-30",
+                "2030-31",
+                "2031-32"
+              ],
+              "series": [
+                {
+                  "name": "Spending",
+                  "color": "#3949AB",
+                  "values": [
+                    35,
+                    115,
+                    185,
+                    145,
+                    5,
+                    5
+                  ]
+                }
+              ],
+              "prefix": "£",
+              "suffix": "m",
+              "decimals": 0
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, Table 6.1, item 31"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Lines to watch",
+          "blocks": [
+            {
+              "type": "row",
+              "label": "AI Security Institute R&D, 2026-27",
+              "value": "£60m",
+              "detail": "Down 13% on 2025-26 before the Budget's extra £120m"
+            },
+            {
+              "type": "row",
+              "label": "Sovereign AI (ring-fenced), 2026-27",
+              "value": "£49.8m",
+              "detail": "Ring-fenced within DSIT's budget"
+            },
+            {
+              "type": "row",
+              "label": "Met Office supercomputer programme",
+              "value": "£1.24bn",
+              "detail": "Whole-life cost, runs to 2032"
+            },
+            {
+              "type": "row",
+              "label": "Edinburgh national supercomputer",
+              "value": "Up to £750m",
+              "detail": "Backed by UKRI, announced at Spending Review 2025"
+            },
+            {
+              "type": "source",
+              "text": "Source: DSIT Main Estimate memorandum 2026 to 2027, May 2026, sections 2.3, 3.3 and 4.1; Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, Scottish Central Belt spotlight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tax & Tech",
+      "icon": "receipt",
+      "header": {
+        "title": "Tax & Tech",
+        "subtitle": "What tech pays, and the tax breaks for innovation"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "Digital Services Tax",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Since April 2020, large search engines, social media platforms and online marketplaces have paid 2% on the revenue they make from UK users. Receipts have more than doubled in four years."
+            },
+            {
+              "type": "line_chart",
+              "title": "Digital Services Tax receipts (£m)",
+              "labels": [
+                "2021-22",
+                "2022-23",
+                "2023-24",
+                "2024-25",
+                "2025-26"
+              ],
+              "series": [
+                {
+                  "name": "DST",
+                  "color": "#3949AB",
+                  "values": [
+                    380,
+                    567,
+                    678,
+                    808,
+                    944
+                  ]
+                }
+              ],
+              "prefix": "£",
+              "suffix": "m",
+              "decimals": 0
+            },
+            {
+              "type": "row",
+              "label": "2025-26",
+              "value": "£944m",
+              "detail": "Up 17% on £808m in 2024-25"
+            },
+            {
+              "type": "note",
+              "text": "£944 million is about 0.1% of HMRC's total receipts of £937.8 billion."
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC tax and NICs receipts, annual table (updated 20 November 2026). HMRC's table starts DST in 2021-22"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "R&D tax relief",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Companies can cut their tax bill, or get cash back, for money spent on research and development. It is one of the biggest business tax reliefs."
+            },
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "£8.2bn",
+                  "label": "Relief claimed, 2024-25"
+                },
+                {
+                  "value": "£51.0bn",
+                  "label": "R&D spending it supported"
+                },
+                {
+                  "value": "40,325",
+                  "label": "Claims, down 17%"
+                },
+                {
+                  "value": "69%",
+                  "label": "Of the value went to 6% of claims"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "label": "Merged scheme & RDEC (mainly large firms)",
+              "value": "£5.9bn",
+              "detail": "15,760 claims, up 29%"
+            },
+            {
+              "type": "row",
+              "label": "SME and ERIS schemes",
+              "value": "£2.3bn",
+              "detail": "24,570 claims, down 29%"
+            },
+            {
+              "type": "row",
+              "label": "2023-24 (revised)",
+              "value": "£7.8bn"
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC, Research and Development Tax Credits Statistics, 29 September 2026. Provisional"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Who claims",
+          "blocks": [
+            {
+              "type": "bar",
+              "label": "Manufacturing",
+              "value": 27,
+              "max": 27,
+              "valueText": "27% of claims · 27% of value"
+            },
+            {
+              "type": "bar",
+              "label": "Information & communication",
+              "value": 27,
+              "max": 27,
+              "valueText": "27% of claims · 20% of value"
+            },
+            {
+              "type": "bar",
+              "label": "Professional, scientific & technical",
+              "value": 20,
+              "max": 27,
+              "valueText": "20% of claims · 24% of value"
+            },
+            {
+              "type": "text",
+              "text": "By registered office, London accounts for 30% of the value claimed, the South East 19% and the East of England 14%."
+            },
+            {
+              "type": "note",
+              "text": "HMRC's figures do not include any assessment of error and fraud."
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC, Research and Development Tax Credits Statistics, September 2026"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "What Budget 2026 changed",
+          "blocks": [
+            {
+              "type": "bullet",
+              "title": "Simpler R&D claims",
+              "text": "The advance notification form goes from April 2027 and the extra information form is simplified. The cost is put at £45–70 million a year."
+            },
+            {
+              "type": "bullet",
+              "title": "Founders' Relief",
+              "text": "From 6 April 2027, founders of high-growth, innovative companies pay 10% Capital Gains Tax on up to £10 million of lifetime gains. It costs £180–300 million a year."
+            },
+            {
+              "type": "bullet",
+              "title": "Bigger share options (EMI2)",
+              "text": "The individual option limit rises to £120,000 from April 2027, helping start-ups pay staff in shares."
+            },
+            {
+              "type": "bullet",
+              "title": "Online marketplaces collect VAT",
+              "text": "From October 2027, online marketplaces must collect VAT on behalf of UK sellers, with a minimum annual sales threshold per platform of £90,000. It raises £165–320 million a year."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, Table 6.1 items 26–28 and 46, paras 6.154, 6.253, 6.257"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI in Government",
+      "icon": "account_balance",
+      "header": {
+        "title": "AI in Government",
+        "subtitle": "Can AI deliver a smaller, better state?"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "The plan",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The government plans to cut departments' administration budgets by 20% in real terms by 2029-30, deeper than the 16% set at the Spending Review. It saves an extra £595 million in 2029-30. The Budget says AI and digital tools will let a smaller Civil Service do more."
+            },
+            {
+              "type": "row",
+              "label": "GovAI",
+              "value": "£35m",
+              "detail": "Frontier AI tools for civil servants, and help building and buying AI"
+            },
+            {
+              "type": "row",
+              "label": "Civil Service AI transformation fund",
+              "value": "£50m",
+              "detail": "2027-28 and 2028-29, paid for from the admin savings"
+            },
+            {
+              "type": "row",
+              "label": "Government Digital Service",
+              "value": "+£134.8m",
+              "detail": "2026-27 increase, including One Login and public sector AI"
+            },
+            {
+              "type": "row",
+              "label": "Public sector AI initiatives",
+              "value": "+£38.0m",
+              "detail": "Including Gov Voice, Customer First and the National Data Library"
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, paras 2.14–2.15 and 6.6; Source: DSIT Main Estimate memorandum 2026 to 2027, May 2026, sections 1.5 and 2.1"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "AI in the NHS",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The Budget says AI diagnostic tools have helped over four million patients get faster lung cancer diagnoses or results, with support from the AI Diagnostic Fund. The NHS delivered efficiencies and savings worth over £10 billion in 2025-26, from all sources, not just AI."
+            },
+            {
+              "type": "text",
+              "text": "An independent review of NHS productivity and AI, led by Mark Bailie, will report in early 2027."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, paras 2.16 onward"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "How much does AI actually save?",
+          "blocks": [
+            {
+              "type": "myth",
+              "myth": "We know how much money AI is saving the government.",
+              "reality": "No official total has been published. The Treasury says departments made £16 billion of efficiencies and savings in 2025-26, but that covers every method, not just AI. AI appears only as case studies."
+            },
+            {
+              "type": "note",
+              "text": "Treat any single headline for AI savings with caution unless it gives a source and a method."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, '£16 billion productivity boost', 21 October 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jobs & Economy",
+      "icon": "trending_up",
+      "header": {
+        "title": "Jobs & Economy",
+        "subtitle": "The size of the UK's AI and tech economy"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "The UK AI sector, 2025",
+          "blocks": [
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "10,488",
+                  "label": "AI firms, up 79%"
+                },
+                {
+                  "value": "£33.6bn",
+                  "label": "AI revenue, up 41%"
+                },
+                {
+                  "value": "£18.6bn",
+                  "label": "AI value added (GVA), up 58%"
+                },
+                {
+                  "value": "130,400",
+                  "label": "AI jobs, up 51%"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Dedicated AI firms, whose main business is AI, brought in £9.2 billion of that revenue."
+            },
+            {
+              "type": "note",
+              "text": "These come from a government-commissioned study and are experimental estimates, not official statistics."
+            },
+            {
+              "type": "source",
+              "text": "Source: DSIT, Artificial Intelligence sector study 2025, 29 October 2026"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "How many businesses use AI?",
+          "blocks": [
+            {
+              "type": "bar",
+              "label": "All firms with 10+ staff, late 2023",
+              "value": 12,
+              "max": 49,
+              "valueText": "~12%",
+              "color": "grey"
+            },
+            {
+              "type": "bar",
+              "label": "All firms with 10+ staff, June 2026",
+              "value": 35,
+              "max": 49,
+              "valueText": "~35%"
+            },
+            {
+              "type": "bar",
+              "label": "Firms with 250+ staff, June 2026",
+              "value": 49,
+              "max": 49,
+              "valueText": "49%"
+            },
+            {
+              "type": "bar",
+              "label": "Firms with 0–9 staff, June 2026",
+              "value": 28,
+              "max": 49,
+              "valueText": "28%"
+            },
+            {
+              "type": "note",
+              "text": "A separate DSIT survey found 16% of firms with five or more staff using AI in early 2025. It asks a different question, so the two cannot be compared directly."
+            },
+            {
+              "type": "source",
+              "text": "Source: ONS, Artificial intelligence in UK businesses: 2023 to 2026, 20 July 2026 (BICS wave 159). Official statistics in development"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "R&D across the whole economy",
+          "blocks": [
+            {
+              "type": "row",
+              "label": "Total UK R&D, 2024",
+              "value": "£79.4bn",
+              "detail": "2.71% of GDP, down from 2.72% in 2023"
+            },
+            {
+              "type": "row",
+              "label": "Done by businesses",
+              "value": "£55.6bn",
+              "detail": "70% of the total"
+            },
+            {
+              "type": "row",
+              "label": "Done by universities",
+              "value": "£17.9bn",
+              "detail": "23% of the total"
+            },
+            {
+              "type": "row",
+              "label": "Business R&D, 2025",
+              "value": "£57.0bn",
+              "detail": "Latest figure, published 27 November 2026"
+            },
+            {
+              "type": "source",
+              "text": "Source: ONS, Gross domestic expenditure on R&D, UK: 2024 (7 August 2026); Business enterprise R&D, UK: 2025 (27 November 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "AI Growth Zones and data centres",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "AI Growth Zones are sites where the government speeds up planning and power connections for big data centres. At least five had been named by February 2026: Oxfordshire, the North East, North Wales, South Wales and North Lanarkshire."
+            },
+            {
+              "type": "row",
+              "label": "North Lanarkshire",
+              "value": "£8.2bn",
+              "detail": "Private investment; more than 3,400 jobs"
+            },
+            {
+              "type": "row",
+              "label": "South Wales",
+              "value": "£10bn",
+              "detail": "Investment announced, November 2025"
+            },
+            {
+              "type": "note",
+              "text": "These are company commitments announced by the government, not money spent. The Lanarkshire figures were supplied by the developer, DataVita."
+            },
+            {
+              "type": "source",
+              "text": "Source: DSIT AI Growth Zone announcements, 2025–26; Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, footnote 147"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Security & Rules",
+      "icon": "shield",
+      "header": {
+        "title": "Security & Rules",
+        "subtitle": "Managing the risks of AI"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "Securing AI",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The Budget's biggest block of AI money, around £500 million, goes on making AI trusted and secure."
+            },
+            {
+              "type": "bullet",
+              "title": "AI Security Institute",
+              "text": "An extra £120 million to test frontier AI models and understand what they can do."
+            },
+            {
+              "type": "bullet",
+              "title": "National AI Biosecurity Initiative",
+              "text": "£100 million for a new AI Biosecurity Lab, plus £50.5 million for bio-surveillance and £14.5 million for medical countermeasures. OpenAI and Anthropic are adding up to £200 million in AI model credits."
+            },
+            {
+              "type": "bullet",
+              "title": "Cyber defence",
+              "text": "A £70 million NERV centre at the National Cyber Security Centre, a £60 million National Cyber Shield, and £24 million to harden public sector technology."
+            },
+            {
+              "type": "bullet",
+              "title": "Rogue AI agents",
+              "text": "A £40 million National Agentic Security Unit to detect and respond to AI systems acting outside their instructions."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, paras 4.129–4.132, 6.103–6.111"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "The Data Centre Covenant",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Data centres use huge amounts of electricity. The new Covenant sets five tests that strategic data centres must meet to get government help with grid connections:"
+            },
+            {
+              "type": "bullet",
+              "title": "Pay their way on energy",
+              "text": "Cover the energy costs they create, so households don't pick up the bill."
+            },
+            {
+              "type": "bullet",
+              "title": "Invest locally",
+              "text": "Agree a Local Benefit Plan with the community."
+            },
+            {
+              "type": "bullet",
+              "title": "Meet green standards",
+              "text": "Minimise water use, publish energy and water use, and reuse waste heat."
+            },
+            {
+              "type": "bullet",
+              "title": "Create jobs",
+              "text": "Offer apprenticeships and use UK suppliers, including British chips."
+            },
+            {
+              "type": "bullet",
+              "title": "Strengthen security",
+              "text": "Give the UK, including the NHS, secure access to compute."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, paras 4.137–4.140"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Sovereignty",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A theme running through the Budget is reducing dependence on other countries for AI. That covers backing British AI firms through the £500 million Sovereign AI Fund, an advanced market commitment to put British chips into public compute, and the Ministry of Defence looking at sovereign compute on its own secure sites."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (HC 726), 28 October 2026, paras 4.127, 4.133, 4.141, 6.99"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "HM Treasury",
+      "detail": "Budget 2026 (HC 726), 28 October 2026; '£16 billion productivity boost', 21 October 2026"
+    },
+    {
+      "title": "DSIT",
+      "detail": "Main Estimate memorandum 2026 to 2027; Artificial Intelligence sector study 2025; AI Growth Zone announcements"
+    },
+    {
+      "title": "HMRC",
+      "detail": "Research and Development Tax Credits Statistics, September 2026; tax and NICs receipts annual table, November 2026"
+    },
+    {
+      "title": "ONS",
+      "detail": "Artificial intelligence in UK businesses: 2023 to 2026; Gross domestic expenditure on R&D 2024; Business enterprise R&D 2025"
+    },
+    {
+      "title": "OECD",
+      "detail": "Macroeconomic productivity gains from Artificial Intelligence in G7 economies, June 2025 (as cited in Budget 2026)"
+    }
+  ]
+}
