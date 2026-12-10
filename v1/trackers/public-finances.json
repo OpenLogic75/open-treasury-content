@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "public-finances",
-  "version": 3,
-  "updatedAt": "2026-11-09",
+  "version": 4,
+  "updatedAt": "2026-12-10",
   "title": "Public Finances",
   "summary": "How much the government borrows, how much it owes, and what the interest costs.",
   "theme": {
@@ -16,8 +16,8 @@
           "id": "psnb_outturn",
           "label": "Borrowing in 2025-26",
           "tickerLabel": "Borrowing 2025-26",
-          "value": "£134.2bn",
-          "asOf": "2025-26, ONS release of 21 October 2026",
+          "value": "£134.3bn",
+          "asOf": "2025-26, ONS release of 20 November 2026",
           "source": "ONS, public sector finances",
           "definition": "Public sector net borrowing: the gap between what the government spends and what it raises in a year.",
           "ticker": true
@@ -72,16 +72,15 @@
           "id": "psnd",
           "label": "Public sector net debt",
           "tickerLabel": "National debt",
-          "value": "£3,005bn",
-          "detail": "94.0% of GDP",
-          "asOf": "End of September 2026",
+          "value": "£3,058bn",
+          "detail": "95.8% of GDP",
+          "asOf": "End of October 2026",
           "source": "ONS, public sector finances",
           "definition": "Everything the public sector owes, minus its cash and other liquid assets. The chart shows debt as a % of GDP.",
           "ticker": true,
           "series": {
             "labels": [
-              "Oct 25",
-              "Nov",
+              "Nov 25",
               "Dec",
               "Jan 26",
               "Feb",
@@ -91,21 +90,22 @@
               "Jun",
               "Jul",
               "Aug",
-              "Sep"
+              "Sep",
+              "Oct"
             ],
             "values": [
+              94.5,
+              94.2,
+              92.1,
+              92.3,
+              93.0,
+              93.4,
+              94.3,
+              94.7,
+              94.1,
               93.9,
-              94.5,
-              94.2,
-              92.2,
-              92.5,
-              93.2,
-              93.5,
-              94.2,
-              94.5,
-              93.8,
-              93.6,
-              94.0
+              94.6,
+              95.8
             ]
           },
           "seriesSuffix": "%"
@@ -120,7 +120,7 @@
             "direction": "up",
             "sentiment": "bad"
           },
-          "asOf": "2025-26, ONS release of 21 October 2026",
+          "asOf": "2025-26, ONS release of 20 November 2026",
           "source": "ONS, central government net interest payable (series NMFX), summed over the financial year",
           "definition": "What central government paid in interest on its debt during the year. It rose as inflation pushed up payments on index-linked gilts.",
           "ticker": true,

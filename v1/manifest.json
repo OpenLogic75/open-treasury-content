@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-27T12:00:00Z",
+  "updatedAt": "2026-12-10T12:00:00Z",
   "feed": {
     "path": "feed.json",
     "version": 2
@@ -44,7 +44,7 @@
       "color": "red",
       "access": "free",
       "path": "trackers/public-finances.json",
-      "version": 3,
+      "version": 4,
       "minSchema": 1,
       "order": 10
     },
