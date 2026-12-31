@@ -1,0 +1,1438 @@
+{
+  "schema": 1,
+  "id": "food-farming-2027",
+  "version": 1,
+  "updatedAt": "2026-12-31",
+  "theme": {
+    "primary": "#2E7D32",
+    "deep": "#1B5E20",
+    "light": "#66BB6A"
+  },
+  "hero": {
+    "kicker": "SPOTLIGHT SERIES · JANUARY 2027",
+    "title": "Food & Farming",
+    "summary": "Food costs about 41% more than in 2020, UK production equals about 60% of our food supply, and not charging VAT on food costs £27 billion a year. What we grow, what we pay, how farming is funded and who goes without",
+    "stats": [
+      {
+        "value": "1.5%",
+        "label": "Food inflation, Nov 2026"
+      },
+      {
+        "value": "60%",
+        "label": "UK production vs food supply"
+      },
+      {
+        "value": "£27.4bn",
+        "label": "VAT not charged on food"
+      },
+      {
+        "value": "68%",
+        "label": "UC households food secure"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Defra",
+      "detail": "Agriculture in the UK 2025; UK Food Security Digest 2026; Farm business income 2025/26; Farming annual report 2025 to 2026; Horticulture statistics 2025; Bird flu latest situation"
+    },
+    {
+      "title": "ONS",
+      "detail": "Consumer price inflation, November 2026 (16 December 2026)"
+    },
+    {
+      "title": "HMRC",
+      "detail": "VAT Notice 701/14; Alcohol Duty rates; Tax relief statistics, January 2026; tax receipts annual table; APR and BPR reforms"
+    },
+    {
+      "title": "HM Treasury",
+      "detail": "Budget 2026 (28 October 2026)"
+    },
+    {
+      "title": "DWP, DfE, FSA and RPA",
+      "detail": "Family Resources Survey FYE 2025; free school meals expansion; consumer insights; delinked payments"
+    }
+  ],
+  "tabs": [
+    {
+      "title": "Overview",
+      "icon": "assessment",
+      "header": {
+        "title": "Overview",
+        "subtitle": "Food, farming and public money"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "The short version",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Food prices have stopped racing ahead, but they haven't come down. Food and soft drinks cost about 41% more than in November 2020, and prices are still rising, by 1.5% in the year to November 2026.\n\nFarming takes up most of the UK's land but a tiny share of the economy, and the way the state supports it is being rebuilt. The old EU-style subsidy, paid by the acre, is almost gone in England. Money now goes to farmers for environmental work instead.\n\nThe biggest public money in food isn't spending at all. Most food carries no VAT, and that costs the Treasury about £27 billion a year in tax it doesn't collect."
+            },
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "1.5%",
+                  "label": "Food inflation, year to Nov 2026"
+                },
+                {
+                  "value": "60%",
+                  "label": "UK production as a share of food supply, 2025"
+                },
+                {
+                  "value": "£27.4bn",
+                  "label": "VAT not charged on food, 2025-26"
+                },
+                {
+                  "value": "91%",
+                  "label": "Households that are food secure"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Five things to know",
+          "blocks": [
+            {
+              "type": "bullet",
+              "title": "Prices are rising slowly, not falling",
+              "text": "Food inflation peaked at 19.1% in March 2023. It's now 1.5%, but that's on top of the earlier rises."
+            },
+            {
+              "type": "bullet",
+              "title": "UK production equals about 60% of our food supply",
+              "text": "That's by value, down from 65% in 2024, mostly because imported coffee and cocoa got pricier, not because farms grew less."
+            },
+            {
+              "type": "bullet",
+              "title": "Subsidies by the acre are ending",
+              "text": "England's delinked payments end in 2027. Environmental schemes got £1.8 billion in 2025-26."
+            },
+            {
+              "type": "bullet",
+              "title": "Inheritance tax now applies to more farms",
+              "text": "From April 2026, farm and business assets above £2.5 million get 50% relief instead of 100%."
+            },
+            {
+              "type": "bullet",
+              "title": "Most households are food secure, but not all",
+              "text": "91% of households are food secure. Among households on Universal Credit it's 68%."
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Where the public money is",
+          "blocks": [
+            {
+              "type": "row",
+              "label": "VAT not charged on food",
+              "value": "£27.4bn",
+              "detail": "2025-26, HMRC projection"
+            },
+            {
+              "type": "row",
+              "label": "Alcohol duty raised",
+              "value": "£12.4bn",
+              "detail": "2025-26, all drinks"
+            },
+            {
+              "type": "row",
+              "label": "Defra spending on farming, England",
+              "value": "£2.3bn",
+              "detail": "2025-26"
+            },
+            {
+              "type": "row",
+              "label": "Agriculture's share of the economy",
+              "value": "0.6%",
+              "detail": "£15.9bn of value added, 2025"
+            },
+            {
+              "type": "row",
+              "label": "Share of UK land that is farmland",
+              "value": "69%",
+              "detail": "2025"
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC Tax relief statistics (January 2026) and tax receipts table; Defra Farming annual report 2025 to 2026; Defra, Agriculture in the United Kingdom 2025 (3 September 2026)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What We Grow",
+      "icon": "eco",
+      "header": {
+        "title": "What We Grow",
+        "subtitle": "UK farming and where our food comes from"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "UK farming in numbers",
+          "blocks": [
+            {
+              "type": "row",
+              "label": "Total Income from Farming, 2025",
+              "value": "£8.4bn",
+              "detail": "Up 21% on 2024"
+            },
+            {
+              "type": "row",
+              "label": "Agriculture's value added, 2025",
+              "value": "£15.9bn",
+              "detail": "0.6% of UK value added"
+            },
+            {
+              "type": "row",
+              "label": "Farmland",
+              "value": "69%",
+              "detail": "Of all UK land"
+            },
+            {
+              "type": "row",
+              "label": "Whole agri-food sector, 2024",
+              "value": "6.2%",
+              "detail": "Of UK value added, from farm to shop and café"
+            },
+            {
+              "type": "row",
+              "label": "Agri-food jobs (Great Britain)",
+              "value": "4.1m",
+              "detail": "Farming, food making, shops and catering"
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Agriculture in the United Kingdom 2025 (3 September 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "How much of our food do we produce?",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Production-to-supply compares what UK farms produce with what we use. Above 100% means we produce more than we use."
+            },
+            {
+              "type": "bar",
+              "label": "Milk",
+              "value": 105,
+              "max": 105,
+              "valueText": "105%"
+            },
+            {
+              "type": "bar",
+              "label": "Lamb",
+              "value": 103,
+              "max": 105,
+              "valueText": "103%"
+            },
+            {
+              "type": "bar",
+              "label": "Carrots, turnips and swede",
+              "value": 97,
+              "max": 105,
+              "valueText": "97%"
+            },
+            {
+              "type": "bar",
+              "label": "Cabbages",
+              "value": 90,
+              "max": 105,
+              "valueText": "90%"
+            },
+            {
+              "type": "bar",
+              "label": "Eggs",
+              "value": 88,
+              "max": 105,
+              "valueText": "88%"
+            },
+            {
+              "type": "bar",
+              "label": "Beef",
+              "value": 84,
+              "max": 105,
+              "valueText": "84%"
+            },
+            {
+              "type": "bar",
+              "label": "Poultry meat",
+              "value": 80,
+              "max": 105,
+              "valueText": "80%"
+            },
+            {
+              "type": "bar",
+              "label": "Potatoes",
+              "value": 71,
+              "max": 105,
+              "valueText": "71%"
+            },
+            {
+              "type": "bar",
+              "label": "Pig meat",
+              "value": 67,
+              "max": 105,
+              "valueText": "67%"
+            },
+            {
+              "type": "bar",
+              "label": "Fresh vegetables",
+              "value": 56,
+              "max": 105,
+              "valueText": "56%",
+              "color": "orange"
+            },
+            {
+              "type": "bar",
+              "label": "Apples",
+              "value": 47,
+              "max": 105,
+              "valueText": "47%",
+              "color": "orange"
+            },
+            {
+              "type": "bar",
+              "label": "Tomatoes",
+              "value": 17,
+              "max": 105,
+              "valueText": "17%",
+              "color": "red"
+            },
+            {
+              "type": "bar",
+              "label": "Fresh fruit",
+              "value": 14,
+              "max": 105,
+              "valueText": "14%",
+              "color": "red"
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Agriculture in the United Kingdom 2025 (3 September 2026), 2025 figures"
+            }
+          ]
+        },
+        {
+          "type": "factcheck",
+          "claim": "The UK only grows 60% of its food.",
+          "verdict": "missing_context",
+          "summary": "60% is the value of UK production compared with all food supply in 2025, down from 65% in 2024. Defra says the main reason was higher prices for imports like coffee, cocoa and chocolate, not a fall in what UK farms grew. For foods that can be grown here, the figure is 72%. And 58% of the food we eat is from the UK, with another 23% from the EU."
+        },
+        {
+          "type": "card",
+          "title": "Where our food comes from",
+          "blocks": [
+            {
+              "type": "bar",
+              "label": "United Kingdom",
+              "value": 58,
+              "max": 58,
+              "valueText": "58%"
+            },
+            {
+              "type": "bar",
+              "label": "European Union",
+              "value": 23,
+              "max": 58,
+              "valueText": "23%"
+            },
+            {
+              "type": "bar",
+              "label": "Rest of the world",
+              "value": 19,
+              "max": 58,
+              "valueText": "19%",
+              "color": "grey"
+            },
+            {
+              "type": "row",
+              "label": "Food, feed and drink imported, 2025",
+              "value": "£68bn"
+            },
+            {
+              "type": "row",
+              "label": "Food trade gap, 2025",
+              "value": "£42.0bn",
+              "detail": "Imports minus exports"
+            },
+            {
+              "type": "row",
+              "label": "Biggest imports by value",
+              "value": "Wine, then chocolate"
+            },
+            {
+              "type": "row",
+              "label": "Imports by volume through the Short Straits",
+              "value": "18%",
+              "detail": "Dover and the Channel Tunnel"
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Agriculture in the United Kingdom 2025 (3 September 2026); Defra, United Kingdom Food Security Digest 2026 (26 November 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Vegetables and potatoes",
+          "blocks": [
+            {
+              "type": "row",
+              "label": "Home-grown vegetables, 2025",
+              "value": "£2.1bn",
+              "detail": "2.6 million tonnes, up 8%"
+            },
+            {
+              "type": "row",
+              "label": "Field vegetables",
+              "value": "£1.7bn",
+              "detail": "The highest on record"
+            },
+            {
+              "type": "row",
+              "label": "Carrots",
+              "value": "£242m",
+              "detail": "The UK is largely self-sufficient almost all year"
+            },
+            {
+              "type": "row",
+              "label": "Potatoes, 2025",
+              "value": "5.5m tonnes",
+              "detail": "Up 8.5%, worth £1.46bn"
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Horticulture statistics 2025 (25 June 2026); Defra, Agriculture in the United Kingdom 2025 (3 September 2026)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Food Prices",
+      "icon": "show_chart",
+      "header": {
+        "title": "Food Prices",
+        "subtitle": "Rising slowly, not falling"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "Food inflation",
+          "blocks": [
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "1.5%",
+                  "label": "Food and soft drinks, year to Nov 2026"
+                },
+                {
+                  "value": "3.6%",
+                  "label": "All prices, year to Nov 2026"
+                },
+                {
+                  "value": "19.1%",
+                  "label": "Food peak, March 2023"
+                },
+                {
+                  "value": "+41%",
+                  "label": "Food prices since Nov 2020"
+                }
+              ]
+            },
+            {
+              "type": "line_chart",
+              "title": "Annual inflation each November (%)",
+              "labels": [
+                "2019",
+                "2020",
+                "2021",
+                "2022",
+                "2023",
+                "2024",
+                "2025",
+                "2026"
+              ],
+              "series": [
+                {
+                  "name": "Food and soft drinks",
+                  "color": "#2E7D32",
+                  "values": [
+                    2.1,
+                    -0.6,
+                    2.5,
+                    16.4,
+                    9.2,
+                    2.0,
+                    4.2,
+                    1.5
+                  ]
+                },
+                {
+                  "name": "All prices",
+                  "color": "#9E9E9E",
+                  "values": [
+                    1.5,
+                    0.3,
+                    5.1,
+                    10.7,
+                    3.9,
+                    2.6,
+                    3.2,
+                    3.6
+                  ]
+                }
+              ],
+              "prefix": "",
+              "suffix": "%",
+              "decimals": 1
+            },
+            {
+              "type": "text",
+              "text": "Food inflation rose to 1.5% in November, from 0.9% in October. It's still well below overall inflation."
+            },
+            {
+              "type": "source",
+              "text": "Source: ONS, Consumer price inflation, November 2026 (16 December 2026), series D7G8, D7G7 and D7BU"
+            }
+          ]
+        },
+        {
+          "type": "myth",
+          "myth": "Food prices are coming down.",
+          "reality": "Not overall. Inflation of 1.5% means prices are still rising, just slowly. ONS's food price index hit a record 145.1 in November 2026, against 142.9 a year earlier and 103.1 in November 2020. Some items are cheaper than a year ago, though."
+        },
+        {
+          "type": "card",
+          "title": "What's cheaper and dearer than a year ago",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Item",
+                "Change, year to Nov 2026"
+              ],
+              "rows": [
+                [
+                  "Butter",
+                  "-6.8%"
+                ],
+                [
+                  "Chocolate",
+                  "-5.1%"
+                ],
+                [
+                  "Cheese",
+                  "-2.6%"
+                ],
+                [
+                  "Grape wine",
+                  "-2.3%"
+                ],
+                [
+                  "Spirits",
+                  "-2.0%"
+                ],
+                [
+                  "Coffee",
+                  "-1.8%"
+                ],
+                [
+                  "Beef",
+                  "-0.9%"
+                ],
+                [
+                  "Poultry",
+                  "+1.0%"
+                ],
+                [
+                  "Potatoes",
+                  "+1.0%"
+                ],
+                [
+                  "Bread",
+                  "+1.3%"
+                ],
+                [
+                  "Eggs",
+                  "+2.0%"
+                ],
+                [
+                  "Fresh fruit",
+                  "+3.5%"
+                ],
+                [
+                  "Fresh vegetables (not potatoes)",
+                  "+4.4%"
+                ],
+                [
+                  "Lamb",
+                  "+6.0%"
+                ],
+                [
+                  "Fresh fish",
+                  "+10.2%"
+                ]
+              ]
+            },
+            {
+              "type": "source",
+              "text": "Source: ONS, Consumer price inflation dataset (MM23), November 2026"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Budget 2026: cutting tariffs on food",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The government has suspended import tariffs on 236 food products until the end of 2028: 135 from 21 June 2026 and 101 more, including baked beans, dried fruit and chocolate, from 26 November 2026."
+            },
+            {
+              "type": "row",
+              "label": "Saving to shoppers, November package",
+              "value": "£120m–£185m",
+              "detail": "A year, Treasury estimate"
+            },
+            {
+              "type": "row",
+              "label": "Saving from both packages",
+              "value": "£245m–£595m",
+              "detail": "A year, Treasury estimate"
+            },
+            {
+              "type": "row",
+              "label": "Fertiliser tariffs",
+              "value": "Suspended",
+              "detail": "Until 31 December 2027"
+            },
+            {
+              "type": "note",
+              "text": "These are Treasury estimates of savings if the tariff cuts are passed on to shoppers."
+            },
+            {
+              "type": "source",
+              "text": "Source: HM Treasury, Budget 2026 (28 October 2026)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "December's inflation figures are due from ONS on 20 January 2027."
+        }
+      ]
+    },
+    {
+      "title": "Tax on the Table",
+      "icon": "receipt",
+      "header": {
+        "title": "Tax on the Table",
+        "subtitle": "VAT, biscuit law and alcohol duty"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "Biscuit law",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Most food has no VAT. Then the law lists exceptions that pay the full 20%: sweets and chocolate, chocolate-covered biscuits, crisps, roasted or salted nuts, ice cream, soft drinks, alcohol, and anything served hot or eaten in a café. Where those lines fall gets very particular."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Item",
+                "VAT"
+              ],
+              "rows": [
+                [
+                  "Jaffa Cake (legally a cake)",
+                  "None"
+                ],
+                [
+                  "Chocolate digestive",
+                  "20%"
+                ],
+                [
+                  "Bourbon (chocolate in the middle)",
+                  "None"
+                ],
+                [
+                  "Chocolate chip cookie",
+                  "None"
+                ],
+                [
+                  "Gingerbread man, chocolate dots for eyes",
+                  "None"
+                ],
+                [
+                  "Gingerbread man, chocolate buttons",
+                  "20%"
+                ],
+                [
+                  "Crisps",
+                  "20%"
+                ],
+                [
+                  "Tortilla chips",
+                  "None"
+                ],
+                [
+                  "Salted pistachios in their shells",
+                  "None"
+                ],
+                [
+                  "Salted peanuts, shelled",
+                  "20%"
+                ],
+                [
+                  "Marshmallows",
+                  "20%"
+                ],
+                [
+                  "Marshmallow teacake",
+                  "None"
+                ],
+                [
+                  "Premium steak",
+                  "None"
+                ],
+                [
+                  "Hot food to take away",
+                  "20%"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The rule for biscuits: plain biscuits are VAT-free, but covering them in chocolate, even partly, makes them taxable. Chocolate inside the biscuit doesn't count. Cakes stay VAT-free even when covered in chocolate."
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC, Food products and VAT (VAT Notice 701/14), updated June 2026, sections 3.4, 3.6 and 3.8"
+            }
+          ]
+        },
+        {
+          "type": "myth",
+          "myth": "VAT is a tax on luxuries.",
+          "reality": "Not for food. VAT applies to almost everything, food is the big exception, and then a list of treats is taxed anyway. A premium steak pays no VAT. A cheap bar of chocolate or bag of crisps pays 20%."
+        },
+        {
+          "type": "card",
+          "title": "What zero-rating food costs",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Charging no VAT on most food is one of the government's biggest tax reliefs. HMRC estimates it at £27.4 billion in 2025-26, about 0.9% of GDP."
+            },
+            {
+              "type": "line_chart",
+              "title": "Cost of zero-rating food (£bn)",
+              "labels": [
+                "2020-21",
+                "2021-22",
+                "2022-23",
+                "2023-24",
+                "2024-25",
+                "2025-26"
+              ],
+              "series": [
+                {
+                  "name": "VAT not collected",
+                  "color": "#2E7D32",
+                  "values": [
+                    20.6,
+                    21.0,
+                    23.8,
+                    26.1,
+                    26.3,
+                    27.4
+                  ]
+                }
+              ],
+              "prefix": "£",
+              "suffix": "bn",
+              "decimals": 1
+            },
+            {
+              "type": "text",
+              "text": "Lower-income households spend a bigger share of their budget on food (15.2% for the poorest fifth against 7.9% for the richest), so the relief matters more to them, though richer households spend more in pounds."
+            },
+            {
+              "type": "note",
+              "text": "2025-26 is a projection. Figures are in cash terms."
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC, Tax relief statistics (22 January 2026); Defra, United Kingdom Food Security Digest 2026 (26 November 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Alcohol duty",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Since August 2023, alcohol duty depends on strength. Rates from 1 February 2026, per litre of pure alcohol:"
+            },
+            {
+              "type": "row",
+              "label": "Wine, spirits and other drinks, 8.5% to 22%",
+              "value": "£30.62"
+            },
+            {
+              "type": "row",
+              "label": "Drinks over 22%",
+              "value": "£33.99"
+            },
+            {
+              "type": "row",
+              "label": "Beer, 3.5% to 8.4%",
+              "value": "£22.58",
+              "detail": "£19.45 on draught in pubs"
+            },
+            {
+              "type": "text",
+              "text": "What that means, before VAT:"
+            },
+            {
+              "type": "row",
+              "label": "Bottle of wine, 75cl at 12%",
+              "value": "£2.76"
+            },
+            {
+              "type": "row",
+              "label": "Bottle of gin, 70cl at 40%",
+              "value": "£9.52",
+              "detail": "A £20 bottle carries about £12.85 of tax with VAT"
+            },
+            {
+              "type": "row",
+              "label": "Pint of 4.5% beer on draught",
+              "value": "About 50p"
+            },
+            {
+              "type": "line_chart",
+              "title": "Alcohol duty raised (£bn)",
+              "labels": [
+                "2020-21",
+                "2021-22",
+                "2022-23",
+                "2023-24",
+                "2024-25",
+                "2025-26"
+              ],
+              "series": [
+                {
+                  "name": "All alcohol duty",
+                  "color": "#2E7D32",
+                  "values": [
+                    12.1,
+                    13.1,
+                    12.4,
+                    12.6,
+                    12.6,
+                    12.4
+                  ]
+                }
+              ],
+              "prefix": "£",
+              "suffix": "bn",
+              "decimals": 1
+            },
+            {
+              "type": "text",
+              "text": "In 2025-26: wine £4.6bn, spirits £4.1bn, beer £3.5bn and cider £0.3bn. Duty rises with RPI inflation on 1 February 2027, and Small Producer Relief becomes more generous, worth about £10 million a year to over 2,000 small producers."
+            },
+            {
+              "type": "note",
+              "text": "Per-bottle figures are Open Treasury calculations from HMRC's published rates."
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC, Alcohol Duty rates from 1 February 2026; HMRC tax receipts annual table; HM Treasury, Budget 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Farming & Public Money",
+      "icon": "payments",
+      "header": {
+        "title": "Farming & Public Money",
+        "subtitle": "Payments, incomes and inheritance tax"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "From subsidies to schemes",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Until 2023, English farmers got the Basic Payment Scheme, paid mostly by the acre. It's being phased out. Farmers now get shrinking 'delinked' payments, which end after 2027, while money moves to schemes that pay for environmental work, such as the Sustainable Farming Incentive."
+            },
+            {
+              "type": "row",
+              "label": "Delinked payments, 2025 scheme",
+              "value": "£265m",
+              "detail": "To about 82,000 farm businesses"
+            },
+            {
+              "type": "row",
+              "label": "Cut to 2026 payments",
+              "value": "98%",
+              "detail": "On the first £30,000, and 100% above that"
+            },
+            {
+              "type": "row",
+              "label": "Last delinked payment",
+              "value": "2027"
+            },
+            {
+              "type": "source",
+              "text": "Source: Rural Payments Agency, Delinked payments guidance; Defra, Farming annual report 2025 to 2026 (15 September 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Defra farming spending, England, 2025-26",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Defra spent £2,322 million on farming in 2025-26. Over 2024-25 and 2025-26 it spent £4,936 million of a promised £5 billion (99%)."
+            },
+            {
+              "type": "bar",
+              "label": "Sustainable Farming Incentive",
+              "value": 738,
+              "max": 887,
+              "valueText": "£738m"
+            },
+            {
+              "type": "bar",
+              "label": "Older stewardship schemes and capital grants",
+              "value": 887,
+              "max": 887,
+              "valueText": "£887m"
+            },
+            {
+              "type": "bar",
+              "label": "Delinked payments",
+              "value": 265,
+              "max": 887,
+              "valueText": "£265m",
+              "color": "grey"
+            },
+            {
+              "type": "bar",
+              "label": "Water and flood grants",
+              "value": 96,
+              "max": 887,
+              "valueText": "£96m"
+            },
+            {
+              "type": "bar",
+              "label": "Livestock Information Programme",
+              "value": 56,
+              "max": 887,
+              "valueText": "£56m"
+            },
+            {
+              "type": "bar",
+              "label": "Farming innovation",
+              "value": 43,
+              "max": 887,
+              "valueText": "£43m"
+            },
+            {
+              "type": "bar",
+              "label": "Productivity grants",
+              "value": 30,
+              "max": 887,
+              "valueText": "£30m"
+            },
+            {
+              "type": "bar",
+              "label": "Landscape Recovery",
+              "value": 25,
+              "max": 887,
+              "valueText": "£25m"
+            },
+            {
+              "type": "note",
+              "text": "All environmental schemes together came to £1,819 million. Other smaller items are not shown."
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Farming annual report 2025 to 2026 (15 September 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "What farms earn, England, 2025-26",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Average Farm Business Income rose 12% to £79,400. On average, £28,600 of that (36%) came from environmental schemes."
+            },
+            {
+              "type": "bar",
+              "label": "Specialist poultry",
+              "value": 302000,
+              "max": 302000,
+              "valueText": "£302,000"
+            },
+            {
+              "type": "bar",
+              "label": "Dairy",
+              "value": 204700,
+              "max": 302000,
+              "valueText": "£204,700"
+            },
+            {
+              "type": "bar",
+              "label": "Specialist pigs",
+              "value": 146500,
+              "max": 302000,
+              "valueText": "£146,500"
+            },
+            {
+              "type": "bar",
+              "label": "All farms",
+              "value": 79400,
+              "max": 302000,
+              "valueText": "£79,400",
+              "color": "grey"
+            },
+            {
+              "type": "bar",
+              "label": "General cropping",
+              "value": 58400,
+              "max": 302000,
+              "valueText": "£58,400",
+              "color": "orange"
+            },
+            {
+              "type": "bar",
+              "label": "Lowland grazing livestock",
+              "value": 50600,
+              "max": 302000,
+              "valueText": "£50,600"
+            },
+            {
+              "type": "bar",
+              "label": "Cereals",
+              "value": 48900,
+              "max": 302000,
+              "valueText": "£48,900",
+              "color": "orange"
+            },
+            {
+              "type": "bar",
+              "label": "Grazing livestock, hills and uplands",
+              "value": 47300,
+              "max": 302000,
+              "valueText": "£47,300"
+            },
+            {
+              "type": "bar",
+              "label": "Horticulture",
+              "value": 40700,
+              "max": 302000,
+              "valueText": "£40,700",
+              "color": "orange"
+            },
+            {
+              "type": "text",
+              "text": "Cereal farms lost £29,700 on average from farming itself. Environmental payments kept their overall income at £48,900. General cropping incomes almost halved, after bad weather and weak prices."
+            },
+            {
+              "type": "note",
+              "text": "Orange shows farm types whose income fell. Averages hide wide differences between farms. Figures cover March 2025 to February 2026."
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Farm business income by type of farm in England, 2025/26 (3 December 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Inheritance tax on farms",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Until April 2026, farmland and family businesses could usually be passed on free of inheritance tax. Now 100% relief covers only the first £2.5 million of qualifying farm and business assets. Above that, relief is 50%, so the effective tax rate is 20%. Couples can pass on an unused allowance, so together they can pass on £5 million of these assets, plus their normal tax-free allowances."
+            },
+            {
+              "type": "row",
+              "label": "Estates paying more, 2026-27",
+              "value": "Up to 1,100",
+              "detail": "Government estimate"
+            },
+            {
+              "type": "row",
+              "label": "Of which claim farm relief",
+              "value": "Up to 185"
+            },
+            {
+              "type": "row",
+              "label": "Farm relief estates not paying more",
+              "value": "About 85%"
+            },
+            {
+              "type": "row",
+              "label": "Original allowance (Budget 2024)",
+              "value": "£1m",
+              "detail": "Raised to £2.5m in December 2025"
+            },
+            {
+              "type": "row",
+              "label": "Inheritance tax raised, all estates, 2025-26",
+              "value": "£8.5bn"
+            },
+            {
+              "type": "source",
+              "text": "Source: HMRC, Agricultural property relief and business property relief reforms (3 March 2026); HMRC tax receipts annual table"
+            }
+          ]
+        },
+        {
+          "type": "factcheck",
+          "claim": "Most family farms will now have to pay inheritance tax.",
+          "verdict": "missing_context",
+          "summary": "The government estimates up to 185 estates claiming farm relief will pay more in 2026-27, around 15% of estates that claim it. The estimate assumes no tax planning, so it's a maximum, and it covers one year only. The estates affected differ each year, and the number can change as land and business values change."
+        }
+      ]
+    },
+    {
+      "title": "Food Security",
+      "icon": "shield",
+      "header": {
+        "title": "Food Security",
+        "subtitle": "Can we reliably feed ourselves?"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "How secure is our food?",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Defra's Food Security Digest brings together official figures on whether the UK can reliably get enough food: how much we produce, where imports come from, and whether households can afford to eat."
+            },
+            {
+              "type": "row",
+              "label": "UK production as a share of supply",
+              "value": "60%",
+              "detail": "72% for foods we can grow here"
+            },
+            {
+              "type": "row",
+              "label": "Fresh fruit produced in the UK",
+              "value": "14%",
+              "detail": "Most is imported"
+            },
+            {
+              "type": "row",
+              "label": "Imports through the Short Straits",
+              "value": "18%",
+              "detail": "By volume"
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, United Kingdom Food Security Digest 2026 (26 November 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Bird flu",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Bird flu (highly pathogenic avian influenza) forces infected flocks to be culled. In the 2026-27 season, the first case was in Scotland on 2 October 2026."
+            },
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "30",
+                  "label": "UK cases this season, to 30 Dec 2026"
+                },
+                {
+                  "value": "25",
+                  "label": "In England"
+                },
+                {
+                  "value": "100",
+                  "label": "Cases in 2025-26"
+                },
+                {
+                  "value": "207",
+                  "label": "Cases in 2022-23"
+                }
+              ]
+            },
+            {
+              "type": "bar",
+              "label": "2021-22",
+              "value": 158,
+              "max": 207,
+              "valueText": "158"
+            },
+            {
+              "type": "bar",
+              "label": "2022-23",
+              "value": 207,
+              "max": 207,
+              "valueText": "207",
+              "color": "red"
+            },
+            {
+              "type": "bar",
+              "label": "2023-24",
+              "value": 6,
+              "max": 207,
+              "valueText": "6"
+            },
+            {
+              "type": "bar",
+              "label": "2024-25",
+              "value": 82,
+              "max": 207,
+              "valueText": "82"
+            },
+            {
+              "type": "bar",
+              "label": "2025-26",
+              "value": 100,
+              "max": 207,
+              "valueText": "100"
+            },
+            {
+              "type": "bar",
+              "label": "2026-27 so far",
+              "value": 30,
+              "max": 207,
+              "valueText": "30",
+              "color": "orange"
+            },
+            {
+              "type": "note",
+              "text": "Seasons run October to September. Figures change often."
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra and APHA, Bird flu: latest situation in England (30 December 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Weather and harvests",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "2025's dry spring and summer hit some crops. General cropping farms saw crop output fall 15%, and sugar beet output fell 38%. Carrot growers had their worst season on record for storage rots. Irrigation investment helped protect some vegetables."
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Farm business income 2025/26; Defra, Horticulture statistics 2025"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Turkeys",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "About 7 million turkeys were slaughtered in the UK in 2025, down from 9 million in 2024 and 2023. Figures are rounded, and detailed turkey production and prices are kept confidential."
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, Agriculture in the United Kingdom 2025 (3 September 2026)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Going Without",
+      "icon": "home",
+      "header": {
+        "title": "Going Without",
+        "subtitle": "Households that struggle to afford food"
+      },
+      "blocks": [
+        {
+          "type": "card",
+          "title": "Who is food secure?",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Being food secure means a household can reliably get enough to eat. These figures are for April 2024 to March 2025."
+            },
+            {
+              "type": "bar",
+              "label": "All households",
+              "value": 91,
+              "max": 91,
+              "valueText": "91%"
+            },
+            {
+              "type": "bar",
+              "label": "Households with children",
+              "value": 88,
+              "max": 91,
+              "valueText": "88%"
+            },
+            {
+              "type": "bar",
+              "label": "Single adults with children",
+              "value": 72,
+              "max": 91,
+              "valueText": "72%",
+              "color": "orange"
+            },
+            {
+              "type": "bar",
+              "label": "Households on Universal Credit",
+              "value": 68,
+              "max": 91,
+              "valueText": "68%",
+              "color": "red"
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, United Kingdom Food Security Digest 2026 (26 November 2026), using DWP Family Resources Survey FYE 2025"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Food banks",
+          "blocks": [
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "3.5%",
+                  "label": "Households using a food bank in the past year"
+                },
+                {
+                  "value": "1.4%",
+                  "label": "In the past 30 days"
+                },
+                {
+                  "value": "16%",
+                  "label": "Universal Credit households, past year"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Food bank use is broadly unchanged: 3.6% of households used one in the year before."
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, United Kingdom Food Security Digest 2026 (26 November 2026), using DWP Family Resources Survey FYE 2025"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "How much of the budget goes on food",
+          "blocks": [
+            {
+              "type": "bar",
+              "label": "Poorest fifth of households",
+              "value": 15.2,
+              "max": 15.2,
+              "valueText": "15.2%",
+              "color": "orange"
+            },
+            {
+              "type": "bar",
+              "label": "All households",
+              "value": 10.9,
+              "max": 15.2,
+              "valueText": "10.9%"
+            },
+            {
+              "type": "bar",
+              "label": "Richest fifth of households",
+              "value": 7.9,
+              "max": 15.2,
+              "valueText": "7.9%"
+            },
+            {
+              "type": "row",
+              "label": "Average household food spend",
+              "value": "£73.70 a week"
+            },
+            {
+              "type": "source",
+              "text": "Source: Defra, United Kingdom Food Security Digest 2026 (26 November 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Worried about food",
+          "blocks": [
+            {
+              "type": "row",
+              "label": "Concerned about food prices",
+              "value": "91%",
+              "detail": "June 2026"
+            },
+            {
+              "type": "row",
+              "label": "Worried about affording food",
+              "value": "24%",
+              "detail": "June 2026"
+            },
+            {
+              "type": "source",
+              "text": "Source: Food Standards Agency consumer insights, June 2026, reported in Defra, United Kingdom Food Security Digest 2026 (26 November 2026)"
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "title": "Free school meals",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Since September 2026, every child in England whose family gets Universal Credit can get free school meals. The government says that's more than 3 million children. 1,400 new free breakfast clubs also opened from September."
+            },
+            {
+              "type": "source",
+              "text": "Source: Department for Education, 1 September 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

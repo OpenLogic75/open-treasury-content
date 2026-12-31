@@ -1,7 +1,55 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "posts": [
+    {
+      "id": "2026-12-31-food-farming-spotlight",
+      "publishedAt": "2026-12-31T16:00:00Z",
+      "tag": "Spotlight",
+      "title": "Food & Farming: the January Spotlight is out",
+      "summary": "Food prices, what UK farms produce, how farming is funded, and why a Jaffa Cake pays no VAT.",
+      "icon": "eco",
+      "color": "green",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Our January Spotlight looks at food and farming: what's happened to food prices, how much of our food the UK produces, how farm payments and inheritance tax are changing, who struggles to afford food, and the strange rules on VAT for biscuits, crisps and nuts."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "1.5%",
+              "label": "Food inflation, year to Nov 2026"
+            },
+            {
+              "value": "60%",
+              "label": "UK production vs food supply"
+            },
+            {
+              "value": "£27.4bn",
+              "label": "VAT not charged on food, 2025-26"
+            },
+            {
+              "value": "91%",
+              "label": "Households that are food secure"
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Read the Food & Farming Spotlight",
+          "action": {
+            "type": "spotlight",
+            "id": "food-farming-2027"
+          }
+        },
+        {
+          "type": "source",
+          "text": "Sources: Defra; ONS; HMRC; HM Treasury; DWP"
+        }
+      ]
+    },
     {
       "id": "2026-11-27-ai-tech-spotlight",
       "publishedAt": "2026-11-27T12:00:00Z",

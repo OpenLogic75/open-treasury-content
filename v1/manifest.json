@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-31T12:00:00Z",
   "feed": {
     "path": "feed.json",
-    "version": 2
+    "version": 3
   },
   "figures": {
     "path": "figures.json",
@@ -33,6 +33,18 @@
       "version": 1,
       "minSchema": 1,
       "order": 20
+    },
+    {
+      "id": "food-farming-2027",
+      "title": "Food & Farming",
+      "subtitle": "January 2027 Spotlight",
+      "icon": "eco",
+      "color": "green",
+      "access": "plus",
+      "path": "spotlights/food-farming-2027.json",
+      "version": 1,
+      "minSchema": 1,
+      "order": 30
     }
   ],
   "trackers": [
