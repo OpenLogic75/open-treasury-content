@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 3,
+  "version": 4,
   "posts": [
     {
       "id": "2026-12-31-food-farming-spotlight",
@@ -47,6 +47,29 @@
         {
           "type": "source",
           "text": "Sources: Defra; ONS; HMRC; HM Treasury; DWP"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-facebook",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "tag": "News",
+      "title": "Follow Open Treasury on Facebook",
+      "summary": "Quick facts, new Spotlights and the stranger corners of the tax system, straight to your feed.",
+      "icon": "campaign",
+      "color": "blue",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Open Treasury is on Facebook. We post short, sourced facts about where public money comes from and where it goes, plus news when a new Spotlight lands.\n\nRecent favourites: why a Jaffa Cake pays no VAT but a chocolate digestive does, and how much of a bottle of gin is tax."
+        },
+        {
+          "type": "link",
+          "title": "Open Treasury on Facebook",
+          "action": {
+            "type": "url",
+            "url": "https://www.facebook.com/profile.php?id=61575205685682"
+          }
         }
       ]
     },
