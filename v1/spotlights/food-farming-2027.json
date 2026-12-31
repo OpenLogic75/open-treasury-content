@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "food-farming-2027",
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-31",
   "theme": {
     "primary": "#2E7D32",
@@ -9,7 +9,7 @@
     "light": "#66BB6A"
   },
   "hero": {
-    "kicker": "SPOTLIGHT SERIES · JANUARY 2027",
+    "kicker": "SPOTLIGHT SERIES · DECEMBER 2026",
     "title": "Food & Farming",
     "summary": "Food costs about 41% more than in 2020, UK production equals about 60% of our food supply, and not charging VAT on food costs £27 billion a year. What we grow, what we pay, how farming is funded and who goes without",
     "stats": [

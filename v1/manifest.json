@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-31T12:00:00Z",
   "feed": {
     "path": "feed.json",
-    "version": 4
+    "version": 5
   },
   "figures": {
     "path": "figures.json",
@@ -37,12 +37,12 @@
     {
       "id": "food-farming-2027",
       "title": "Food & Farming",
-      "subtitle": "January 2027 Spotlight",
+      "subtitle": "December 2026 Spotlight",
       "icon": "eco",
       "color": "green",
       "access": "plus",
       "path": "spotlights/food-farming-2027.json",
-      "version": 1,
+      "version": 2,
       "minSchema": 1,
       "order": 30
     }

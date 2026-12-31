@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "posts": [
     {
       "id": "2026-12-31-food-farming-spotlight",
       "publishedAt": "2026-12-31T16:00:00Z",
       "tag": "Spotlight",
-      "title": "Food & Farming: the January Spotlight is out",
+      "title": "Food & Farming: the December Spotlight is out",
       "summary": "Food prices, what UK farms produce, how farming is funded, and why a Jaffa Cake pays no VAT.",
       "icon": "eco",
       "color": "green",
       "blocks": [
         {
           "type": "text",
-          "text": "Our January Spotlight looks at food and farming: what's happened to food prices, how much of our food the UK produces, how farm payments and inheritance tax are changing, who struggles to afford food, and the strange rules on VAT for biscuits, crisps and nuts."
+          "text": "Our December Spotlight looks at food and farming: what's happened to food prices, how much of our food the UK produces, how farm payments and inheritance tax are changing, who struggles to afford food, and the strange rules on VAT for biscuits, crisps and nuts."
         },
         {
           "type": "stats",
